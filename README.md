@@ -12,6 +12,12 @@ Durante mi formación académica y servicio social adquirí conocimientos en pro
 
 Me interesa continuar aprendiendo, fortalecer mis habilidades y participar en proyectos donde pueda aplicar mis conocimientos y seguir creciendo profesionalmente.
 
+## 📄 Currículum vitae
+
+Puedes consultar mi currículum vitae para conocer más sobre mi formación académica, habilidades técnicas y experiencia.
+
+- [Consultar mi CV](./curr%C3%ADculum%20vitae/)
+
 ## 🎓 Formación académica
 
 **Universidad Jean Piaget**
@@ -97,8 +103,8 @@ Proyecto de desarrollo web enfocado en la presentación y promoción de una marc
 - Google OAuth 2.0
 
 **Enlaces del proyecto:**
-- [Visitar sitio web](https://montelia.42web.io)
-- [Consultar código fuente en GitHub](https://github.com/ElizabethMontiel/montelia)
+- **Sitio web:** [Visitar Montelia](https://montelia.42web.io)
+- **Código fuente:** [Consultar repositorio en GitHub](https://github.com/ElizabethMontiel/montelia)
 
 ### 💡 SmartGlow | Automatización Residencial
 
@@ -151,7 +157,7 @@ En las siguientes secciones se encuentran los certificados y la información cor
 
 - [Cursos de Cisco](./cursos/cisco/)
 - [Cursos de Santander](./cursos/santander/)
-- [Formación complementaria](./formación-complementaria/)
+- [Formación complementaria](./formaci%C3%B3n-complementaria/)
 
 ## 🌎 Idiomas
 
