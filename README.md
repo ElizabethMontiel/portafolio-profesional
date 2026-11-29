@@ -16,7 +16,7 @@ Me interesa continuar aprendiendo, fortalecer mis habilidades y participar en pr
 
 Puedes consultar mi currículum vitae para conocer más sobre mi formación académica, habilidades técnicas y experiencia.
 
-- [Consultar mi CV](./curr%C3%ADculum%20vitae/)
+- [Consultar mi CV](./cv/)
 
 ## 🎓 Formación académica
 
@@ -157,7 +157,7 @@ En las siguientes secciones se encuentran los certificados y la información cor
 
 - [Cursos de Cisco](./cursos/cisco/)
 - [Cursos de Santander](./cursos/santander/)
-- [Formación complementaria](./formaci%C3%B3n-complementaria/)
+- [Formación complementaria](./formacion-complementaria/)
 
 ## 🌎 Idiomas
 
