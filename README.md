@@ -1,16 +1,16 @@
-# Elizabeth Montiel Loyo 👩‍💻
+# Elizabeth Montiel 👩‍💻
 
-### Ingeniería en Sistemas Computacionales | Desarrollo de Software
+**Ingeniería en Sistemas Computacionales | Desarrollo de Software**
 
-¡Bienvenido/a a mi portafolio profesional!
+¡Te doy la bienvenida a mi portafolio profesional!
 
-## Sobre mí
+## 👩‍💻 Sobre mí
 
-Soy egresada de Ingeniería en Sistemas Computacionales por la Universidad Jean Piaget. Me interesa el desarrollo de software y las aplicaciones web y móviles.
+Soy egresada de Ingeniería en Sistemas Computacionales por la Universidad Jean Piaget. Me interesa el desarrollo de software, especialmente la creación de aplicaciones web y móviles.
 
-Durante mi formación académica y servicio social he adquirido conocimientos en programación, desarrollo de aplicaciones, bases de datos, automatización de documentación y soporte técnico.
+Durante mi formación académica y servicio social adquirí conocimientos en programación, desarrollo de aplicaciones, bases de datos, automatización de documentación y soporte técnico.
 
-Me interesa continuar aprendiendo, fortalecer mis habilidades técnicas y participar en proyectos donde pueda aplicar mis conocimientos y seguir creciendo profesionalmente.
+Me interesa continuar aprendiendo, fortalecer mis habilidades y participar en proyectos donde pueda aplicar mis conocimientos y seguir creciendo profesionalmente.
 
 ## 🎓 Formación académica
 
@@ -22,14 +22,14 @@ Ingeniería en Sistemas Computacionales
 
 ## 💻 Habilidades técnicas
 
-**Lenguajes de programación**
+**Lenguajes de programación y desarrollo web**
 - Python
 - Java
 - C/C++
 - JavaScript
 - PHP
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Kotlin
 - Dart
 
@@ -66,16 +66,45 @@ Septiembre 2024 – Marzo 2025
 - Apoyo administrativo a la dirección y docentes de posgrado.
 - Creación de formularios en Google Forms para procesos internos.
 - Desarrollo de una página web con base de datos SQL.
-- Diseño y presentación de archivos en Excel para organización de docentes, materias y horarios.
+- Diseño y elaboración de archivos en Excel para la organización de docentes, materias y horarios.
 - Digitalización de horarios académicos.
 - Elaboración de guías, presentaciones y videos explicativos sobre Microsoft Office, Google Workspace y Canva.
 
 ## 🚀 Proyectos
 
-### 💡 SmartGlow
+### 🍰 Montelia | Repostería Artesanal
+
+**Sitio web de repostería | Proyecto personal**
+
+Proyecto de desarrollo web enfocado en la presentación y promoción de una marca de repostería artesanal. Su objetivo es ofrecer un espacio digital donde los visitantes puedan consultar el catálogo de postres y solicitar información o realizar pedidos mediante WhatsApp.
+
+**Características desarrolladas:**
+- Catálogo de postres disponibles.
+- Páginas individuales para compartir productos.
+- Panel administrativo para gestionar productos.
+- Administración y moderación de testimonios.
+- Autenticación con Google para publicar testimonios.
+- Integración de pedidos mediante WhatsApp.
+- Diseño adaptable a computadoras y dispositivos móviles.
+
+**Tecnologías utilizadas:**
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Composer
+- Google OAuth 2.0
+
+**Enlaces del proyecto:**
+- [Visitar sitio web](https://montelia.42web.io)
+- [Consultar código fuente en GitHub](https://github.com/ElizabethMontiel/montelia)
+
+### 💡 SmartGlow | Automatización Residencial
+
 **Aplicación móvil | Proyecto universitario | Junio 2025**
 
-Solución de automatización residencial (IoT) para el control remoto y programado de iluminación mediante tecnología Bluetooth.
+Proyecto académico orientado a la automatización residencial (IoT), desarrollado para controlar y programar la iluminación de manera remota mediante comunicación Bluetooth.
 
 **Características:**
 - Comunicación entre una aplicación móvil y el hardware Arduino UNO.
@@ -90,12 +119,14 @@ Solución de automatización residencial (IoT) para el control remoto y programa
 - MySQL
 - Arduino UNO
 - Bluetooth HC-05
-- Volley
 
-### 🐾 Huellitas
+*Proyecto universitario. Actualmente no se dispone del código fuente.*
+
+### 🐾 Huellitas | Adopción Responsable y Productos para Mascotas
+
 **Aplicación móvil | Proyecto universitario | Julio 2024**
 
-Plataforma móvil integral diseñada para apoyar la gestión de adopciones responsables de mascotas y la comercialización de productos especializados.
+Proyecto académico de una plataforma móvil diseñada para apoyar la gestión de adopciones responsables de mascotas y la comercialización de productos especializados.
 
 **Características:**
 - Módulo de adopción responsable.
@@ -110,56 +141,30 @@ Plataforma móvil integral diseñada para apoyar la gestión de adopciones respo
 - XAMPP
 - Visual Studio Code
 
-*Proyecto académico. Actualmente no cuento con el código fuente disponible.*
-
-### 🍰 Montelia
-**Sitio web de repostería | Proyecto personal**
-
-Proyecto personal de desarrollo web enfocado en la presentación y promoción de productos de repostería.
-
-El objetivo es ofrecer un sitio web donde los visitantes puedan consultar los postres disponibles y realizar pedidos mediante WhatsApp.
-
-**Características desarrolladas:**
-- Catálogo de postres.
-- Panel administrativo para gestionar productos.
-- Administración de testimonios.
-- Inicio de sesión administrativo.
-- Integración de pedidos mediante WhatsApp.
-- Diseño adaptable a computadoras y dispositivos móviles.
-
-**Tecnologías utilizadas:**
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-
-**Repositorio:** [Ver proyecto Montelia](https://github.com/montiel471/montelia)
+*Proyecto académico. Actualmente no se dispone del código fuente.*
 
 ## 📚 Cursos y certificaciones
 
-He complementado mi formación académica mediante cursos de diferentes instituciones y plataformas.
+He complementado mi formación académica mediante cursos y certificaciones de diferentes instituciones y plataformas.
 
-En esta sección encontrarás los certificados y una descripción de los conocimientos adquiridos.
+En las siguientes secciones se encuentran los certificados y la información correspondiente a cada formación:
 
-- Cursos de Cisco.
-- Cursos de Santander.
-- Formación complementaria.
+- [Cursos de Cisco](./cursos/cisco/)
+- [Cursos de Santander](./cursos/santander/)
+- [Formación complementaria](./formación-complementaria/)
 
 ## 🌎 Idiomas
 
-- Español: Nativo.
-- Inglés: Nivel básico.
+- Español: nativo.
+- Inglés: nivel básico.
 
 ## 🎯 Objetivo profesional
 
-Continuar desarrollándome en el área de tecnología, adquirir experiencia profesional y participar en proyectos donde pueda aportar mis conocimientos, aprender nuevas herramientas y crecer profesionalmente.
+Continuar desarrollándome en el área de tecnología, adquirir experiencia profesional y participar en proyectos donde pueda aportar mis conocimientos, aprender nuevas herramientas y contribuir al desarrollo de soluciones tecnológicas.
 
 ## 📩 Contacto
 
-- **Correo profesional:** elizabeth.montiel.ly@gmail.com
+- **Correo profesional:** [elizabeth.montiel.ly@gmail.com](mailto:elizabeth.montiel.ly@gmail.com)
 - **GitHub:** [ElizabethMontiel](https://github.com/ElizabethMontiel)
 
----
-
-*Gracias por visitar mi portafolio.* 😊
+Gracias por visitar mi portafolio. 😊
