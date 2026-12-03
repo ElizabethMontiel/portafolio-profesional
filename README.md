@@ -155,9 +155,13 @@ He complementado mi formación académica mediante cursos y certificaciones de d
 
 En las siguientes secciones se encuentran los certificados y la información correspondiente a cada formación:
 
-- [Cursos de Cisco](./cursos/cisco/)
-- [Cursos de Santander](./cursos/santander/)
-- [Formación complementaria](./formacion-complementaria/)
+**Cursos:**
+- [Cisco](./cursos/cisco/)
+- [Santander](./cursos/santander/)
+- [Otros](./cursos/otros/)
+
+**Formación complementaria:**
+- [Consultar formación complementaria](./formacion-complementaria/)
 
 ## 🌎 Idiomas
 
