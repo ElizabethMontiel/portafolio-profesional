@@ -6,6 +6,7 @@ Montelia es un proyecto de desarrollo web enfocado en la presentación y promoci
 
 - **Sitio web:** https://montelia.42web.io
 - **Repositorio:** https://github.com/ElizabethMontiel/montelia
+- **Manual técnico:** [Consultar documentación técnica del proyecto](https://github.com/ElizabethMontiel/montelia/blob/main/docs/Manual-Tecnico-Montelia.pdf)
 
 ## 🛠️ Tecnologías utilizadas
 
